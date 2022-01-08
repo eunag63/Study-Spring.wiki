@@ -24,6 +24,7 @@
 ---
 ### 7. Spring Security
 * .permitAll() : 설정한 리소스의 접근을 인증절차 없이 허용한다.
+* 인증/인가 성공 시에만 Controller에게 회원 정보 전달 (UserDetails)
 
 ---
 ### 8. PK

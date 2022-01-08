@@ -20,3 +20,7 @@
 ---
 ### 6. HTTP/HTTPS
 * HTTP는 상태를 정하지 않는다.
+
+---
+### 7. Spring Security
+* .permitAll() : 설정한 리소스의 접근을 인증절차 없이 허용한다

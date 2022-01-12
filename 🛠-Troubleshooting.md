@@ -9,6 +9,8 @@
 
 * 해결 : 개발자도구로 에러 내용을 확인 후 Spring Security의 URL 허용 정책에 변경이 필요하다가 판단 후 해결.
 
-### 3. 관리자 권한 제어
+### 3. 권한 제어
 * index.html에 admin id를 가진 div를 추가하기로 함. 상품 조회 시 역할 별로 분리하여 API 호출하는데 일반 회원에게도 관리자 권한을 갖게 되는 이슈 발생.
-* 해결 : Spring Security에 권한을 설정하여
+<img width="700" alt="스크린샷 2022-01-12 오후 10 54 21" src="https://user-images.githubusercontent.com/77442567/149153818-e69f574b-2ab0-40af-93da-2a6760b4475d.png">
+
+* 해결 : Spring Security에 권한을 설정하여 API 별 권한 제어 실행.

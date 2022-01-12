@@ -50,3 +50,9 @@
 ### 11. 인터페이스/클래스
 
 ---
+### 12. model.addAttribute() 메소드
+* View에 데이터 전달하는 방법 중 하나
+* key, value 쌍으로 전달
+* 사용 방법
+  * Model addAttribute(String name, Object value)
+  * Model addAttribute(Object value)

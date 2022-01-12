@@ -27,6 +27,9 @@
 * CSRF : 사이트 간 요청 위조 공격
   * 스프링 시큐리티 3.2부터는 CSRF 보안이 기본 설정으로 활성화
   * 비활성화(_csrf.disable()_)한다면 애플리케이션에 제출되는 폼을 성공적으로 얻오 오는데 문제가 발생하거나 CSRF 공격에 그냥 방치하는 것과 같기에 좋은 방법이 아니다.
+* 권한 설정
+  * GrantedAuthority는 ID, Password 기반 인증에서 UserDetailsService를 통해서 조회된다.
+  * getAuthorities() 메소드를 통하여, 인증받은 사용자의 authorities를 조회할 수 있다.
 
 ---
 ### 8. PK

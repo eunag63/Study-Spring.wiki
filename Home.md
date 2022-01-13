@@ -71,6 +71,7 @@
 - @PathVariable : URL 정의 부분과 Method 내의 Parameter 부분에 정의를 하여 사용이 가능
 - @RequestBody : 컨트롤러에서 데이터를 인자에 할당하는 대표적인 방법
 - @RequestParam : 단일 파라미터를 전달 받을 때 사용
+- @AllArgsConstructor : 생성자를 자동으로 생성 ❗️
 
 ### 15. OAuth2
 - 사용자가 애플리케이션에게 모든 권한을 넘기지 않고 사용자 대신 서비스를 이용할 수 있게 해주는 HTTP 기반의 보안 프로토콜

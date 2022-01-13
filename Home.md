@@ -62,6 +62,15 @@
   * Model addAttribute(String name, Object value)
   * Model addAttribute(Object value)
 
+### 13. 추상클래스
+- 반드시 클래스 내에 충상메소드 abstract가 존재해야 한다.
+- 단일상속만 가능하다
+- class A extends B라고 하면 A는 B라는 클래스를 상속 받겠다
+
+### 14. annotation
+- @PathVariable : URL 정의 부분과 Method 내의 Parameter 부분에 정의를 하여 사용이 가능
+- @RequestBody : 컨트롤러에서 데이터를 인자에 할당하는 대표적인 방법
+
 <br>
 
 # 🛠 trouble shooting

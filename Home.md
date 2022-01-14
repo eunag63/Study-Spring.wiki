@@ -50,7 +50,7 @@
 * Bean 등록하고자 한다면 @Bean과 @Configuration 어노테이션을 활용
 * @Configuration : 해당 클래스에서 1개 이상의 Bean을 생성하고 있음을 명시, @Bean 어노테이션을 사용하는 클래스의 경우 반드시 함께 사용
   * 물론 @Configuration 없이 사용 가능하나 메소드 호출을 통해 객체를 생성할 때 싱글톤을 보장하지 못함
-
+* @Component : Bean으로 설정
 
 ### 11. 인터페이스/클래스
 
@@ -79,6 +79,15 @@
 ### 16. JPA 관계매핑
 - 다대일(M:1) 단방향 단계
     - `@ManyToOne` , `@JoinColum(name=””)` 을 이용해서 할 수 있다
+
+### 17. Test
+- annotation
+  - @Nested : 예쁘게 단을 나눌 수 있음
+  - @BeforeEach : 모든 test에서 한 번씩 걸치고 test를 하라는 의미
+
+### 18. static
+- 다른 클래스 안에 함수를 사용하고 싶을때 함수 앞에 static라고 표시해주기
+- public이여야함
 
 <br>
 

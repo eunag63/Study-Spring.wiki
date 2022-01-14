@@ -106,3 +106,10 @@
 ### 3. 권한 제어
 * index.html에 admin id를 가진 div를 추가하기로 함. 상품 조회 시 역할 별로 분리하여 API 호출하는데 일반 회원에게도 관리자 권한을 갖게 되는 이슈 발생.
 <img width="700" alt="스크린샷 2022-01-12 오후 10 54 21" src="https://user-images.githubusercontent.com/77442567/149153818-e69f574b-2ab0-40af-93da-2a6760b4475d.png">
+
+
+### 4. Mockito 를 사용한 단위 테스트 오류
+* Mockito 를 사용한 단위 테스트를 하던 중 오류 발생. 
+<img width="800" alt="스크린샷 2022-01-14 오후 10 08 05" src="https://user-images.githubusercontent.com/77442567/149520422-70e635c4-3c72-4bf2-be6c-08c8e0e3bb51.png">
+* 해결 : Mock만 선언하고 사용 케이스를 제대로 정의하지 못함. Mock 사용 케이스 추가하여 해결함.
+

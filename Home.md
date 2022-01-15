@@ -89,6 +89,13 @@
 - 다른 클래스 안에 함수를 사용하고 싶을때 함수 앞에 static라고 표시해주기
 - public이여야함
 
+### 19. getter / setter
+- 클래스의 멤버 변수는 `private`로 접근제한자를 설정한 후 getter/setter을 통해 멤버변수의 값을 변경, 호출
+- getter - 호출
+  - 외부에서 객체의 데이터를 읽을 때도 메소드를 사용
+- setter - 변경
+  - 외부에서 메소드를 통해 데이터에 접근하도록 유도
+
 <br>
 
 # 🛠 trouble shooting
